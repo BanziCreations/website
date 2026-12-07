@@ -46,7 +46,7 @@ window.ILVETOTECH_PRODUCTS = [
 
     // --- Homepage card -------------------------------------------------
     shortDescription: "Lightweight USB-C screens that add a second display to your laptop. Six models from 13.3 to 24 inches, all plug and play.",
-    image: "https://aura-displays.com/cdn/shop/collections/Mega_Menu_1000_1000_copie_21.jpg?v=1761323706",      // Aura's own official image for this category (1500 x 1500)
+    image: "assets/images/products/single-monitors.jpg",
     imageFallback: "assets/images/products/product-1.svg",   // local drawing, used only if the image above fails to load
     imageAlt: "Aura Displays Single Monitors",
     buttonLabel: "Learn More",
@@ -92,7 +92,7 @@ window.ILVETOTECH_PRODUCTS = [
 
     // --- Homepage card -------------------------------------------------
     shortDescription: "Two screens per model for a wider workspace. Eight models from 14 to 24 inches, up to 2.5K QHD.",
-    image: "https://aura-displays.com/cdn/shop/collections/Mega_Menu_1000_1000_copie_11.jpg?v=1761322914",      // Aura's own official image for this category (1500 x 1500)
+    image: "assets/images/products/dual-monitors.jpg",
     imageFallback: "assets/images/products/product-2.svg",   // local drawing, used only if the image above fails to load
     imageAlt: "Aura Displays Dual Monitors",
     buttonLabel: "Learn More",
@@ -138,7 +138,7 @@ window.ILVETOTECH_PRODUCTS = [
 
     // --- Homepage card -------------------------------------------------
     shortDescription: "A 24 inch Full HD smart display running Google TV. Stream without a laptop, or plug in and work.",
-    image: "https://aura-displays.com/cdn/shop/collections/35_copie_2.jpg?v=1761325142",      // Aura's own official image for this category (1500 x 1500)
+    image: "assets/images/products/smart-monitors.jpg",
     imageFallback: "assets/images/products/product-3.svg",   // local drawing, used only if the image above fails to load
     imageAlt: "Aura Displays Smart Monitors",
     buttonLabel: "Learn More",
@@ -182,7 +182,7 @@ window.ILVETOTECH_PRODUCTS = [
 
     // --- Homepage card -------------------------------------------------
     shortDescription: "Larger screens for a fixed desk, in 24 and 27 inch sizes with Full HD and 4K options.",
-    image: "https://aura-displays.com/cdn/shop/collections/39_copie.jpg?v=1762127192",      // Aura's own official image for this category (1500 x 1500)
+    image: "assets/images/products/desktop-monitors.jpg",
     imageFallback: "assets/images/products/product-4.svg",   // local drawing, used only if the image above fails to load
     imageAlt: "Aura Displays Desktop Monitors",
     buttonLabel: "Learn More",
