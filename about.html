@@ -1,12 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJWDZVDF"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About ILVETOTECH | Portable Monitor Guides</title>
@@ -33,6 +27,16 @@
   .hub-card p{margin-top:10px;color:var(--steel);font-size:16px;}
   .hub-card .more{display:inline-block;margin-top:14px;font-family:var(--font-display);font-weight:700;font-size:15px;color:var(--signal);}
   .hub-note{margin-top:36px;font-size:15px;color:var(--steel);}
+
+  /* Table of contents */
+  .toc{margin-top:28px;padding:20px 24px;background:#fff;border:1px solid var(--line-light);border-radius:2px;}
+  .toc-title{font-family:var(--font-display);font-weight:700;font-size:16px;}
+  .toc ol{margin:12px 0 0;padding-left:22px;columns:2;column-gap:36px;font-size:15px;line-height:1.5;}
+  .toc li{margin:0 0 8px;break-inside:avoid;}
+  .toc a{color:var(--ink);text-underline-offset:3px;}
+  .toc a:hover{color:var(--signal);}
+  .art h2,.about h2,.legal h2{scroll-margin-top:96px;}
+  @media (max-width:700px){.toc ol{columns:1;}}
 </style>
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"AboutPage","name":"About ILVETOTECH","url":"https://www.ilvetotech.com/about.html",
@@ -76,16 +80,27 @@
     .todo{margin-top:16px;padding:14px 16px;border-left:3px solid var(--signal);background:#fff;font-size:15px;}
   </style>
 
+  <nav class="toc" aria-label="Table of contents">
+    <div class="toc-title">On this page</div>
+    <ol>
+      <li><a href="#what-this-site-is">What this site is</a></li>
+      <li><a href="#how-we-make-money">How we make money</a></li>
+      <li><a href="#how-we-write-our-guides">How we write our guides</a></li>
+      <li><a href="#corrections">Corrections</a></li>
+      <li><a href="#who-is-behind-the-site">Who is behind the site</a></li>
+    </ol>
+  </nav>
+
   <div class="about">
 
-    <h2>What this site is</h2>
+    <h2 id="what-this-site-is">What this site is</h2>
     <p>Choosing a portable monitor is harder than it looks. Drivers, USB-C video support, weight and real-world reviews matter as much as the spec sheet. ILVETOTECH reads the published reviews, checks the manufacturer’s specifications, and explains the practical points that decide whether a product will work for you.</p>
 
-    <h2>How we make money</h2>
+    <h2 id="how-we-make-money">How we make money</h2>
     <p>ILVETOTECH is an affiliate of <a href="https://aura-displays.com/" target="_blank" rel="noopener">Aura Displays</a>. When you buy through one of our links, we may earn a commission at no extra cost to you. Those links are marked as sponsored, and we put an affiliate disclosure on every page that has them.</p>
     <p>We are not Aura Displays. We don’t sell, ship or support the products, and we can’t see or change your order. Purchases, returns and warranty claims are handled by Aura.</p>
 
-    <h2>How we write our guides</h2>
+    <h2 id="how-we-write-our-guides">How we write our guides</h2>
     <ul>
       <li><strong>We say what we did.</strong> At the moment we summarize published reviews and the manufacturer’s own specifications instead of lab-testing products ourselves, and each guide says so at the top.</li>
       <li><strong>We link our sources.</strong> Every review or spec we rely on is linked, so you can read the original.</li>
@@ -94,10 +109,10 @@
       <li><strong>We disclose hands-on testing.</strong> If we test a unit ourselves, or a manufacturer provides one, we will say so in the guide.</li>
     </ul>
 
-    <h2>Corrections</h2>
+    <h2 id="corrections">Corrections</h2>
     <p>If you spot something wrong or out of date, please <a href="contact.html">tell us</a>. We check it, fix the page, and update the “Updated” date on the guide.</p>
 
-    <h2>Who is behind the site</h2>
+    <h2 id="who-is-behind-the-site">Who is behind the site</h2>
     <p>Hugh runs ILVETOTECH. He started it after struggling with traditional monitors and the tangle of cords they need. That led him to portable and multi-screen monitors, and this site is where he shares what he learns, including the setup problems that spec sheets leave out.</p>
 
   </div>
