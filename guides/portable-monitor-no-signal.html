@@ -58,6 +58,16 @@
   .art-table th{white-space:normal;}
   .art-table th,.art-table td{padding-right:16px;}
   @media (max-width:560px){.art{padding-bottom:56px;} .art-verdict{padding:20px 18px;} .art-table{font-size:14px;} .art-table th{white-space:normal;} .art-table th,.art-table td{padding-right:8px;}}
+
+  /* Table of contents */
+  .toc{margin-top:28px;padding:20px 24px;background:#fff;border:1px solid var(--line-light);border-radius:2px;}
+  .toc-title{font-family:var(--font-display);font-weight:700;font-size:16px;}
+  .toc ol{margin:12px 0 0;padding-left:22px;columns:2;column-gap:36px;font-size:15px;line-height:1.5;}
+  .toc li{margin:0 0 8px;break-inside:avoid;}
+  .toc a{color:var(--ink);text-underline-offset:3px;}
+  .toc a:hover{color:var(--signal);}
+  .art h2,.about h2,.legal h2{scroll-margin-top:96px;}
+  @media (max-width:700px){.toc ol{columns:1;}}
 </style>
 </head>
 <body>
@@ -99,11 +109,31 @@
 
   <p class="art-note"><strong>How we wrote this:</strong> we haven’t tested every laptop and monitor combination, and we don’t claim to. This guide pulls together manufacturer support pages from Dell, Plugable and Apple, technical explainers, and the problems owners describe on support forums. Everything is linked at the bottom so you can check it yourself.</p>
 
-  <h2>Why a perfectly good monitor shows “No signal”</h2>
+  <nav class="toc" aria-label="Table of contents">
+    <div class="toc-title">On this page</div>
+    <ol>
+      <li><a href="#why-a-perfectly-good-monitor-shows-no-signal">Why a perfectly good monitor shows “No signal”</a></li>
+      <li><a href="#step-1-check-that-your-laptop-s-usb-c-port-can-output-video">Step 1: Check that your laptop’s USB-C port can output video</a></li>
+      <li><a href="#step-2-check-the-cable-and-which-port-you-re-plugged-into">Step 2: Check the cable, and which port you’re plugged into</a></li>
+      <li><a href="#step-3-make-sure-the-monitor-has-enough-power">Step 3: Make sure the monitor has enough power</a></li>
+      <li><a href="#step-4-try-hdmi-instead-of-usb-c">Step 4: Try HDMI instead of USB-C</a></li>
+      <li><a href="#step-5-check-the-input-and-your-display-settings">Step 5: Check the input and your display settings</a></li>
+      <li><a href="#step-6-test-the-monitor-on-another-device">Step 6: Test the monitor on another device</a></li>
+      <li><a href="#step-7-use-displaylink-or-instantview-if-the-port-can-t-outp">Step 7: Use DisplayLink or InstantView if the port can’t output video</a></li>
+      <li><a href="#quick-reference-symptoms-and-fixes">Quick reference: symptoms and fixes</a></li>
+      <li><a href="#when-only-some-screens-work-dual-and-triple-portable-monitor">When only some screens work (dual and triple portable monitors)</a></li>
+      <li><a href="#before-you-buy-a-portable-monitor">Before you buy a portable monitor</a></li>
+      <li><a href="#common-questions">Common questions</a></li>
+      <li><a href="#still-stuck">Still stuck?</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="why-a-perfectly-good-monitor-shows-no-signal">Why a perfectly good monitor shows “No signal”</h2>
   <p>“No signal” just means the monitor is awake but nothing is sending it a picture. The trap is the USB-C plug. USB-C describes the shape of a connector, not what the port behind it can do. One USB-C port can carry video, power and data. The one right beside it might only charge your phone and move files. They look identical.</p>
   <p>To send video, a USB-C port needs to support DisplayPort Alternate Mode (usually shortened to DP Alt Mode), or be a Thunderbolt or USB4 port, which include it. <a href="https://www.dell.com/support/kbdoc/en-us/000141328/guide-to-usb-type-c" target="_blank" rel="noopener">Dell’s support documentation</a> explains that a port without it sends no image to the display, and that plugging in anyway does no harm. It’s also a chain with three links. <a href="https://engadget.com/2254118/how-to-know-if-usb-c-port-supports-video" target="_blank" rel="noopener">As Engadget points out</a>, the laptop’s port, the cable and the monitor all have to handle video, and a weak link anywhere gives you the same black screen.</p>
 
-  <h2>Step 1: Check that your laptop’s USB-C port can output video</h2>
+  <h2 id="step-1-check-that-your-laptop-s-usb-c-port-can-output-video">Step 1: Check that your laptop’s USB-C port can output video</h2>
   <p>This is behind a lot of “portable monitor not working” complaints, so start here.</p>
   <ul>
     <li><strong>Look at the port.</strong> A small DisplayPort logo, a Thunderbolt lightning bolt or a USB4 logo beside the connector means video is supported. No marking doesn’t prove it isn’t, but it’s a useful clue.</li>
@@ -113,30 +143,30 @@
   </ul>
   <p>Older machines are where this tends to bite. Engadget notes that many earlier USB standards don’t carry video, and USB 3.1 and 3.2 ports may or may not, depending on the manufacturer. One owner on <a href="https://h30434.www3.hp.com/t5/Notebook-Hardware-and-Upgrade-Questions/USB-C-type-not-working-with-HP-Elitebook-745-G3/td-p/6513044" target="_blank" rel="noopener">HP’s support forum</a> hit exactly that wall with an older business laptop and concluded the port was there for power and data only.</p>
 
-  <h2>Step 2: Check the cable, and which port you’re plugged into</h2>
+  <h2 id="step-2-check-the-cable-and-which-port-you-re-plugged-into">Step 2: Check the cable, and which port you’re plugged into</h2>
   <p>Not every USB-C cable carries video. Some are built for charging or slow data. The quickest test is to use the cable that came with the monitor, since it’s meant to do the job, and only then try another cable that’s advertised for video output.</p>
   <p>Then look at the monitor’s ports. Many portable monitors have two USB-C sockets with different jobs: one for power and one for connecting to your laptop, as the portable monitor maker UPERFECT explains <a href="https://uperfect.com/blogs/portable-monitor/why-my-portable-monitor-shows-no-signal" target="_blank" rel="noopener">on its blog</a>. Put the video cable in the power-only socket and you’ll get a lit screen with no picture. Check the little labels beside each port, or the manual, to see which is which.</p>
 
-  <h2>Step 3: Make sure the monitor has enough power</h2>
+  <h2 id="step-3-make-sure-the-monitor-has-enough-power">Step 3: Make sure the monitor has enough power</h2>
   <p>Single-cable setups look neat, but they ask your laptop to power the screen and send video through the same cable. Some laptops manage that and some don’t. In a <a href="https://community.frame.work/t/responded-amd-framework-portable-monitor-wont-work/41156" target="_blank" rel="noopener">Framework community thread</a>, an owner described a monitor that worked over one cable on a Lenovo and an HP, yet on their Framework laptop it powered up and then showed “No signal”. Another owner in the same thread reported the monitor lighting up for a second before dropping out.</p>
   <p>The fix worth trying regardless: plug a wall charger into the monitor’s power port, and use the other port for the connection to your laptop. A reply on <a href="https://learn.microsoft.com/en-us/answers/a/12439270" target="_blank" rel="noopener">Microsoft’s Q&amp;A forum</a> makes the same point for HDMI setups: HDMI carries the picture and the USB connection supplies the power.</p>
 
-  <h2>Step 4: Try HDMI instead of USB-C</h2>
+  <h2 id="step-4-try-hdmi-instead-of-usb-c">Step 4: Try HDMI instead of USB-C</h2>
   <p>If your laptop has an HDMI port and your monitor has HDMI or mini-HDMI, this is the most dependable workaround. Run HDMI for the picture and feed the monitor’s power separately. In another Framework thread, an owner’s <a href="https://community.frame.work/t/fw13-external-display-issues-diy-win11-amd-r7-7840u-2-8k-120hz-display-bios-3-05/58070" target="_blank" rel="noopener">monitor showed “No signal” over USB-C</a> but produced a picture as soon as HDMI was connected.</p>
   <p>One thing that doesn’t work: a USB-C hub, or a USB-C-to-HDMI cable, can’t rescue a laptop whose USB-C port doesn’t output video. Engadget makes the point that those adapters rely on the same DP Alt Mode support the port is missing. They’re great when the port is capable, but they can’t create a signal the port never sends.</p>
 
-  <h2>Step 5: Check the input and your display settings</h2>
+  <h2 id="step-5-check-the-input-and-your-display-settings">Step 5: Check the input and your display settings</h2>
   <p>If the monitor has more than one input, it may be sitting on the wrong one. Open its on-screen menu and pick the input you’re using, or switch it to automatic if it has that option.</p>
   <p>On Windows, press the Windows key and P together and choose Extend or Duplicate. Then open Settings, then System, then Display, and use the option to detect other displays. Owners in support threads run through these steps early on, and they cost nothing. On a Mac, open System Settings and go to Displays. While you’re there, install any pending operating system and firmware updates and restart the laptop with the monitor connected. It’s a standard suggestion on manufacturer support forums, and occasionally it’s all it takes.</p>
 
-  <h2>Step 6: Test the monitor on another device</h2>
+  <h2 id="step-6-test-the-monitor-on-another-device">Step 6: Test the monitor on another device</h2>
   <p>If you still have no picture, work out whether the monitor or the laptop is the problem. Plug the monitor into another laptop, or into a phone or tablet that supports video over USB-C. Owners in forum threads do this early because it splits the problem in two. If the monitor works elsewhere, the issue lies with your laptop’s port, your cable or the power. If it fails everywhere, contact the seller about a replacement. Keep in mind that not every phone can output video, so one that fails isn’t proof of a faulty monitor.</p>
 
-  <h2>Step 7: Use DisplayLink or InstantView if the port can’t output video</h2>
+  <h2 id="step-7-use-displaylink-or-instantview-if-the-port-can-t-outp">Step 7: Use DisplayLink or InstantView if the port can’t output video</h2>
   <p>If you’ve confirmed your laptop’s USB-C port can’t output video and it has no HDMI port, there’s one more route. DisplayLink and Silicon Motion’s InstantView send video over ordinary USB using a driver, so they can work even where DP Alt Mode isn’t available. Plugable, which sells DisplayLink docks and adapters, <a href="https://kb.plugable.com/general-support-articles/how-to-determine-your-usb-c-port-video-capabilities" target="_blank" rel="noopener">describes this approach</a> as a way to add displays to laptops with limited native support, including through USB-A ports.</p>
   <p>The catch is that you can’t switch this on for just any monitor. You need a monitor built around that technology, or a DisplayLink adapter or dock between the laptop and the screen, and you’ll have to install a driver. On a work laptop, check with your IT team first, since many companies restrict driver installs.</p>
 
-  <h2>Quick reference: symptoms and fixes</h2>
+  <h2 id="quick-reference-symptoms-and-fixes">Quick reference: symptoms and fixes</h2>
   <div class="art-table-wrap">
     <table class="art-table">
       <caption class="sr-only">Common portable monitor no signal symptoms, likely causes and fixes</caption>
@@ -154,11 +184,11 @@
     </table>
   </div>
 
-  <h2>When only some screens work (dual and triple portable monitors)</h2>
+  <h2 id="when-only-some-screens-work-dual-and-triple-portable-monitor">When only some screens work (dual and triple portable monitors)</h2>
   <p>Multi-screen units add another layer. Your laptop has to feed every screen, and many setups rely on driver software instead of native video. That’s part of why reviewers of the Triple Aero Pro Max got such different results on different laptops: one got two of three screens working over USB-C until adding an HDMI cable, and another couldn’t get all three recognized at all. Our <a href="triple-aero-pro-max-review.html">Triple Aero Pro Max review</a> covers what each reviewer found.</p>
   <p>If you’re on a MacBook, also check how many external displays your chip supports natively. <a href="https://support.apple.com/en-us/122212" target="_blank" rel="noopener">Apple lists the limits for each model</a>, and BenQ notes that the standard M1 and M2 chips handle <a href="https://www.benq.com/en-ph/knowledge-center/knowledge/dock-for-mac.html" target="_blank" rel="noopener">only one external display natively</a>. That can explain why a two-screen monitor shows only one picture, unless the monitor uses driver-based technology to get around the limit.</p>
 
-  <h2>Before you buy a portable monitor</h2>
+  <h2 id="before-you-buy-a-portable-monitor">Before you buy a portable monitor</h2>
   <p>A few minutes of checking saves a return. Before you order:</p>
   <ul>
     <li>Confirm your laptop’s USB-C port supports video using the checks above, or that it has an HDMI port.</li>
@@ -169,7 +199,7 @@
   </ul>
   <p>If you’re comparing options, our guides to Aura’s <a href="../products/product-1.html">Single Monitors</a> and <a href="../products/product-2.html">Dual Monitors</a> list the connections and compatibility details we found for each range.</p>
 
-  <h2>Common questions</h2>
+  <h2 id="common-questions">Common questions</h2>
   <div class="art-faq">
     <h3>Why does my portable monitor turn on but say “No signal”?</h3>
     <p>It’s getting power, but no picture is reaching it. The usual reasons are a USB-C port that doesn’t output video, a cable that can’t carry video, or the video cable plugged into the monitor’s power-only port. Work through steps 1 to 3 above.</p>
@@ -184,10 +214,10 @@
     <p>Many single-screen portable monitors work as plug and play. Multi-screen units, and anything built on DisplayLink or Silicon Motion technology, usually need a driver. Your monitor’s manual will say which camp it’s in.</p>
   </div>
 
-  <h2>Still stuck?</h2>
+  <h2 id="still-stuck">Still stuck?</h2>
   <p>If you’ve worked through every step and the screen still says “No signal”, <a href="../contact.html">send us your laptop and monitor models</a> and we’ll point you in the right direction. Include what you’ve already tried, which saves time.</p>
 
-  <h2>Sources</h2>
+  <h2 id="sources">Sources</h2>
   <ul class="art-sources">
     <li><a href="https://www.dell.com/support/kbdoc/en-us/000141328/guide-to-usb-type-c" target="_blank" rel="noopener">Dell: Guide to DisplayPort over USB-C</a></li>
     <li><a href="https://kb.plugable.com/general-support-articles/how-to-determine-your-usb-c-port-video-capabilities" target="_blank" rel="noopener">Plugable: How to determine your USB-C port video capabilities</a></li>
