@@ -100,7 +100,7 @@
     text-align:center;
   }
   .hero-disclosure p{
-    color:var(--aluminum);font-size:11px;line-height:1.5;margin:0 auto;
+    color:#e4e7ea;font-size:13px;line-height:1.55;margin:0 auto;
     max-width:760px;
   }
 
@@ -123,7 +123,9 @@
   }
   @media(max-width:760px){
     .section-nav{order:3;flex-basis:100%;margin-top:10px;padding-top:10px;border-top:1px solid var(--line-dark);}
-    .topbar .wrap{flex-wrap:wrap;}
+    .topbar .wrap{flex-wrap:wrap;justify-content:center;gap:16px;}
+    .topbar .btn{margin-left:0;}
+    .topbar-brand img{height:44px;}
   }
 
   /* ===== HERO ===== */
@@ -411,24 +413,7 @@
   @media(max-width:600px){
     .back-to-top{width:42px;height:42px;bottom:18px;right:18px;font-size:18px;}
   }
-
-  .side-cta{
-    position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:90;
-    background:var(--signal);color:#fff;text-decoration:none;
-    font-family:var(--font-display);font-weight:700;font-size:13.5px;
-    letter-spacing:0.04em;
-    padding:20px 10px;
-    border-radius:0 8px 8px 0;
-    box-shadow:0 6px 18px rgba(0,0,0,.28);
-    writing-mode:vertical-rl;
-    transform:translateY(-50%);
-    transition:background .15s ease, padding .15s ease;
-    white-space:nowrap;
-  }
-  .side-cta:hover{background:#FF3E3E;padding-left:14px;}
-  @media(max-width:600px){
-    .side-cta{font-size:12px;padding:16px 8px;}
-  }
+  
   .footer-top{
     display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;
     gap:28px;padding-bottom:32px;border-bottom:1px solid var(--line-dark);margin-bottom:28px;
@@ -485,6 +470,12 @@
   .lg-all a{font-family:var(--font-display);font-weight:700;color:var(--ink);text-underline-offset:4px;}
   .lg-all a:hover{color:var(--signal);}
   @media(max-width:700px){.lg-grid{grid-template-columns:1fr;}}
+  .disclosure-strip{background:#0f1113;border-bottom:1px solid var(--line-dark);padding:9px 0;text-align:center;}
+  .disclosure-strip p{margin:0;color:#fff;font-size:14px;line-height:1.4;}
+  @media(max-width:700px){
+    .section-nav button{min-height:44px;}
+    footer a{display:inline-block;padding:10px 4px;}
+  }
 </style>
 <link rel="stylesheet" href="assets/featured-products.css">
 <!-- Meta Pixel Code -->
@@ -507,9 +498,11 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
 </head>
 <body>
 
+<div class="disclosure-strip" role="note"><div class="wrap"><p>ILVETOtech may earn a commission when you buy through links on this page.</p></div></div>
+
 <div class="topbar" id="topbar">
   <div class="wrap">
-    <div class="topbar-brand"><img src="assets/images/home/ilvetotech-logo.png" alt="Ilvetotech"><span>Triple Aero Pro Max · Aura Displays</span></div>
+    <div class="topbar-brand"><img src="assets/images/home/ilvetotech-logo.png" alt="ILVETOtech logo"><span>Triple Aero Pro Max · Aura Displays</span></div>
     <nav class="section-nav" id="sectionNav">
       <button class="active" data-target="#top">Home</button>
       <button data-target="#why">Why Upgrade</button>
@@ -528,20 +521,20 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
 <section class="hero" id="top">
   <div class="wrap">
     <div class="hero-disclosure">
-      <p>This page contains affiliate links. If you purchase the Triple Aero Pro Max through a link on this page, we may earn a commission at no extra cost to you. All specifications, pricing, and policies referenced above reflect information published by Aura Displays and are subject to change, please confirm current details on their site before ordering.</p>
+      <p>This page contains affiliate links; if you buy the Triple Aero Pro Max through one, we may earn a commission at no extra cost to you. Last checked against Aura’s pages on 26 December 2026 (the 15.6, 16 and 18.5 inch models, shipping, returns and warranty; the 14 inch figures were not re-checked). Please confirm details on Aura’s site before ordering. ILVETOtech has not tested these products. We check claims against Aura’s published information and label what reviewers and customers report.</p>
     </div>
     <div class="hero-grid">
       <div>
-        <div class="hero-eyebrow">Triple Aero Pro Max 18.5&Prime; · the flagship configuration</div>
-        <h1>The biggest screen real estate a laptop bag has <span style="color:var(--signal);">ever carried.</span></h1>
-        <p class="lede">Three 18.5-inch anti-glare displays, full aluminum construction, and enough panel size to fit any laptop you own. One USB-C cable. A full desk, anywhere you sit down.</p>
+        <div class="hero-eyebrow">Triple Aero Pro Max · four models</div>
+        <h1>Three extra screens that <span style="color:var(--signal);">fold flat for your bag.</span></h1>
+        <p class="lede">The Triple Aero Pro Max is a folding aluminum stand that holds three anti-glare screens above your laptop. It connects with one USB-C cable on laptops that support video over USB-C, and it comes in four models. ILVETOtech is an independent affiliate site: we check Aura’s claims against its published information, and we have not tested the product.</p>
         <div class="hero-ctas">
           <a class="btn" href="https://aura-displays.com/p6efkg" target="_blank" rel="noopener sponsored">See today's price at Aura →</a>
           <a class="btn-ghost" href="#models">Compare all 4 sizes</a>
         </div>
         <div class="hero-trust">
           <div class="trust-item"><span class="num">4.4 / 5</span><span class="lbl">from 389 reviews on Aura’s site</span></div>
-          <div class="trust-item"><span class="num">1 yr</span><span class="lbl">worldwide warranty</span></div>
+          <div class="trust-item"><span class="num">1 yr</span><span class="lbl">warranty</span></div>
           <div class="trust-item"><span class="num">14 day</span><span class="lbl">return window</span></div>
         </div>
       </div>
@@ -549,7 +542,7 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
         <div class="hero-video-wrap">
           <img src="assets/images/home/hero-three-screens-outdoors.jpg" alt="Triple Aero Pro Max three-screen portable monitor set up with a laptop on a picnic table in a forest" width="1000" height="1000" fetchpriority="high" decoding="async">
         </div>
-        <div class="hero-badge">Reviewed by TechRadar, Tom’s Hardware, PCMag &amp; Tom’s Guide</div>
+        <div class="hero-badge">15.6″ model reviewed by TechRadar, Tom’s Hardware, PCMag &amp; Tom’s Guide</div>
       </div>
     </div>
   </div>
@@ -560,8 +553,8 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="problem-grid">
       <div>
-        <h2>A single screen turns every task into a queue.</h2>
-        <p class="problem-kicker">One window at a time isn't a workflow, it's a waiting line.</p>
+        <h2>One screen means switching windows all day.</h2>
+        <p class="problem-kicker">Most laptop work involves more than one thing at once.</p>
         <div class="problem-thumbs">
           <div class="thumb"><img loading="lazy" decoding="async" src="assets/images/home/triangular-collaboration-mode.jpg" alt="Triple Aero Pro Max in triangular collaboration mode"></div>
           <div class="thumb"><img loading="lazy" decoding="async" src="assets/images/home/folded-flat-next-to-laptop.jpg" alt="Triple Aero Pro Max folded flat next to a laptop, showing its travel-ready size"></div>
@@ -571,15 +564,15 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
       <div class="problem-list">
         <div class="problem-item">
           <div class="mark">01</div>
-          <div><p>You're flicking between a spreadsheet, a browser tab, and a video call, never seeing more than one at a time.</p></div>
+          <div><p>You flick between a spreadsheet, a browser tab and a video call, and only ever see one at a time.</p></div>
         </div>
         <div class="problem-item">
           <div class="mark">02</div>
-          <div><p>A proper dual-monitor rig means a hub, two power bricks, a tangle of cables, and a desk that only works in one room.</p></div>
+          <div><p>A desk with two monitors means a hub, two power bricks and a tangle of cables, and it only works in one room.</p></div>
         </div>
         <div class="problem-item">
           <div class="mark">03</div>
-          <div><p>Working from a café, an airport lounge, or a client's office means going back down to one small screen, every time.</p></div>
+          <div><p>Working from a café, an airport lounge or a client’s office usually means going back to one small screen.</p></div>
         </div>
         <div class="problem-item">
           <div class="mark">04</div>
@@ -596,8 +589,8 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
     <div class="solution-grid">
       <div class="solution-copy">
         <div class="hero-eyebrow">The Triple Aero Pro Max</div>
-        <h2>Three screens that fold flat<span style="color:var(--signal);">, then stand up in seconds.</span></h2>
-        <p class="lede">Machined from aluminum and built specifically to sit above a laptop, the Triple Aero opens into three anti-glare displays arranged like an instrument panel, with a single USB-C cable carrying the video signal from your laptop to all three.</p>
+        <h2>Three screens that fold flat<span style="color:var(--signal);">, then stand up above your laptop.</span></h2>
+        <p class="lede">Built from aluminum to sit above a laptop, the Triple Aero opens into three anti-glare displays in a row. On laptops that support video over USB-C, one cable carries the picture to all three. The figures below are Aura’s listed specs for the 15.6&Prime; Full HD model.</p>
         <div class="spec-strip">
           <div><div class="spec-val">300</div><div class="spec-lbl">nits brightness</div></div>
           <div><div class="spec-val">1500:1</div><div class="spec-lbl">contrast ratio</div></div>
@@ -619,12 +612,12 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
 <section class="section how light" id="how">
   <div class="wrap">
     <div class="how-head">
-      <h2>Set up once. Then it's a five-second habit.</h2>
+      <h2>Set it up once, then it’s unfold and plug in.</h2>
     </div>
     <div class="steps">
       <div class="step"><div class="step-num">1</div><h4>Unfold the stand</h4><p>The built-in kickstand locks open with an adjustable, multi-level foot.</p></div>
-      <div class="step"><div class="step-num">2</div><h4>Open the screens</h4><p>Precision hinges swing all three panels into a curved horizon above the laptop.</p></div>
-      <div class="step"><div class="step-num">3</div><h4>Plug in the power supply</h4><p>The included PD adapter powers all three displays independently of your laptop battery.</p></div>
+      <div class="step"><div class="step-num">2</div><h4>Open the screens</h4><p>The hinges swing all three panels into a gentle curve above the laptop.</p></div>
+      <div class="step"><div class="step-num">3</div><h4>Plug in the power supply</h4><p>The included USB-C power delivery (PD) adapter powers all three displays independently of your laptop battery.</p></div>
       <div class="step"><div class="step-num">4</div><h4>Connect one USB-C cable</h4><p>A single cable to your laptop carries the video signal to all three screens at once. This needs a USB-C port that supports video; otherwise use the included HDMI and USB cables.</p></div>
       <div class="step"><div class="step-num">5</div><h4>Install the driver</h4><p>A short one-time installer, a few minutes, and the displays are ready to use.</p></div>
     </div>
@@ -632,7 +625,7 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
       <div class="icon" style="color:var(--signal);">◆</div>
       <div>
         <h4 style="background:var(--signal);color:#fff;display:inline-block;padding:4px 10px;">Worth knowing before you buy</h4>
-        <p>This is not a plug-and-play device. It needs a one-time driver install and its own power adapter (both included), it doesn't run purely off a laptop's USB port. If you're planning to use it on a locked-down work laptop, check with your IT team that driver installation is permitted before you order.</p>
+        <p>It isn’t plug and play. It needs a one-time driver install, and Aura recommends running it from its own power adapter (both are included). Tom’s Guide found its laptop battery drained quickly without the adapter. If you plan to use it on a locked-down work laptop, check that your IT team allows driver installs before you order.</p>
       </div>
     </div>
   </div>
@@ -643,33 +636,33 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="models-intro">
       <div class="models-head">
-        <h2>One product, <span style="color:var(--signal);">four sizes.</span></h2>
-        <p class="lede">Every version shares the same aluminum build, USB-C connection, and driver-based setup, the difference is screen size, resolution, and how much it weighs in your bag.</p>
+        <h2>Four models, <span style="color:var(--signal);">one design.</span></h2>
+        <p class="lede">Aura sells these as four models: the Triple Aero Pro 14&Prime;, Pro Max 15.6&Prime;, Pro Max 16&Prime; Ultra and Pro Studio 18.5&Prime;. They share the same aluminum build, USB-C connection and driver-based setup. The differences are screen size, resolution and weight.</p>
       </div>
       <div class="sizes-visual">
-        <img loading="lazy" decoding="async" src="assets/images/home/three-panel-sizes.jpg" alt="Triple Aero Pro Max shown in its three available panel sizes">
+        <img loading="lazy" decoding="async" src="assets/images/home/three-panel-sizes-clean.jpg" alt="Triple Aero Pro Max with three screens raised above a laptop">
         <img loading="lazy" decoding="async" class="angle-2" src="assets/images/home/front-facing-angle.jpg" alt="Triple Aero Pro Max viewed from a front-facing angle">
       </div>
     </div>
 
     <div class="tabs" role="tablist">
-      <button class="tab active" data-tab="m185">18.5&Prime; <span class="flagship-tag">Flagship</span><span class="price">From $699</span></button>
-      <button class="tab soldout" data-tab="m156u">15.6&Prime; Ultra QHD<span class="price">From $679</span></button>
-      <button class="tab" data-tab="m156">15.6&Prime;<span class="price">From $599</span></button>
-      <button class="tab" data-tab="m14">14&Prime; Plus<span class="price">From $549</span></button>
+      <button class="tab active" data-tab="m185">18.5&Prime; Pro Studio<span class="price">Full HD</span></button>
+      <button class="tab" data-tab="m156u">16&Prime; Pro Max Ultra<span class="price">QHD 2.5K</span></button>
+      <button class="tab" data-tab="m156">15.6&Prime; Pro Max<span class="price">Full HD</span></button>
+      <button class="tab" data-tab="m14">14&Prime; Pro<span class="price">Full HD+</span></button>
     </div>
 
     <div class="model-panel" id="panel-m14">
       <div class="model-specs">
         <div class="row"><div class="k">Screen size</div><div class="v">3x 14&Prime;</div></div>
         <div class="row"><div class="k">Resolution</div><div class="v">1920 × 1200 (FHD+ 2.2K)</div></div>
-        <div class="row"><div class="k">Weight</div><div class="v">6.06 lbs / 2.75 kg</div></div>
+        <div class="row"><div class="k">Weight</div><div class="v">5.18 lbs / 2.35 kg</div></div>
         <div class="row"><div class="k">Folded thickness</div><div class="v">1.06 in / 27 mm</div></div>
-        <div class="row"><div class="k">Power supply</div><div class="v">65W PD, included</div></div>
-        <div class="row"><div class="k">Laptop match</div><div class="v">12&Prime;–17.3&Prime; laptops</div></div>
+        <div class="row"><div class="k">Power supply</div><div class="v">45W PD or higher</div></div>
+        <div class="row"><div class="k">Laptop match</div><div class="v">12&Prime;–18.5&Prime; laptops</div></div>
       </div>
       <div>
-        <p>The lightest and most compact of the four, the natural choice if the Triple Aero is going in a bag most days and coming out on trains, in cafés, and at client sites.</p>
+        <p>The lightest of the four, and the one Aura rates for a standard laptop backpack. The natural choice if it will travel with you most days.</p>
         <div class="model-note">Aspect ratio 16:10. Same aluminum build and anti-glare IPS panels as every other size in the range.</div>
       </div>
     </div>
@@ -684,23 +677,23 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
         <div class="row"><div class="k">Laptop match</div><div class="v">12&Prime;–18.5&Prime; laptops</div></div>
       </div>
       <div>
-        <p>The size most buyers land on, noticeably more screen real estate than the 14&Prime; for a modest weight increase, at Full HD across all three panels.</p>
-        <div class="model-note">Best fit if you mainly work from one or two regular spots and want the biggest jump in usable space per dollar.</div>
+        <p>A step up in screen size from the 14&Prime; for a modest increase in weight, at Full HD across all three panels.</p>
+        <div class="model-note">A good fit if you work from one or two regular spots and want more screen space without the weight of the 18.5&Prime;.</div>
       </div>
     </div>
 
     <div class="model-panel" id="panel-m156u">
       <div class="model-specs">
-        <div class="row"><div class="k">Screen size</div><div class="v">3x 15.6&Prime;</div></div>
-        <div class="row"><div class="k">Resolution</div><div class="v">2560 × 1440 QHD 2.5K</div></div>
-        <div class="row"><div class="k">Weight</div><div class="v">7.28 lbs / 3.3 kg</div></div>
+        <div class="row"><div class="k">Screen size</div><div class="v">3x 16&Prime;</div></div>
+        <div class="row"><div class="k">Resolution</div><div class="v">QHD 2.5K (Aura gives no pixel count on the page checked)</div></div>
+        <div class="row"><div class="k">Weight</div><div class="v">6.28 lbs / 2.85 kg</div></div>
         <div class="row"><div class="k">Folded thickness</div><div class="v">1.06 in / 27 mm</div></div>
-        <div class="row"><div class="k">Power supply</div><div class="v">65W PD, included</div></div>
+        <div class="row"><div class="k">Power supply</div><div class="v">45W PD or higher</div></div>
         <div class="row"><div class="k">Laptop match</div><div class="v">12&Prime;–18.5&Prime; laptops</div></div>
       </div>
       <div>
-        <p>Same footprint as the standard 15.6&Prime;, with a sharper QHD panel for anyone doing detailed design, photo, or video work where pixel density matters.</p>
-        <div class="model-note">This configuration is currently showing as sold out on Aura's site, availability can change, so check current stock before ordering.</div>
+        <p>A sharper QHD panel for design, photo and video work, at a weight close to the 15.6&Prime; model. Aura lists it as the Triple Aero Pro Max 16&Prime; Ultra.</p>
+        <div class="model-note">Aura rates this model for a large backpack or carry-on bag.</div>
       </div>
     </div>
 
@@ -709,13 +702,13 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
         <div class="row"><div class="k">Screen size</div><div class="v">3x 18.5&Prime;</div></div>
         <div class="row"><div class="k">Resolution</div><div class="v">1920 × 1080 Full HD</div></div>
         <div class="row"><div class="k">Weight</div><div class="v">9.70 lbs / 4.4 kg</div></div>
-        <div class="row"><div class="k">Folded thickness</div><div class="v">1.1 in / 30 mm</div></div>
-        <div class="row"><div class="k">Power supply</div><div class="v">100W PD, included</div></div>
-        <div class="row"><div class="k">Laptop match</div><div class="v">Fits all laptop sizes</div></div>
+        <div class="row"><div class="k">Folded thickness</div><div class="v">1.18 in / 30 mm</div></div>
+        <div class="row"><div class="k">Power supply</div><div class="v">100W PD or higher</div></div>
+        <div class="row"><div class="k">Laptop match</div><div class="v">12&Prime;–18.5&Prime; laptops</div></div>
       </div>
       <div>
-        <p>The largest configuration in the range, and the one built for a desk you're not folding away every day, three full 18.5-inch panels give you the closest thing to a real triple-monitor rig that still packs down flat. If the Triple Aero is landing on one main workstation rather than living in a bag, this is the size that makes the biggest difference.</p>
-        <div class="model-note">Fits laptops of any size. Draws more power than the smaller three sizes, so it ships with a 100W adapter rather than the 65W unit.</div>
+        <p>The largest size in the range, built for a desk you don’t fold away every day. Three full 18.5-inch panels give you a triple-monitor setup that still packs down flat. If it will live on one main workstation and not in a bag, this is the size to look at.</p>
+        <div class="model-note">It draws more power than the smaller sizes, so Aura lists a 100W adapter as the minimum.</div>
       </div>
     </div>
 
@@ -733,8 +726,8 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
     <div class="feature-row">
       <div class="feature-copy">
         <span class="tag">Power</span>
-        <h3 class="heading-divider">It can charge your laptop back.</h3>
-        <p>Because the Triple Aero runs on its own PD power adapter, it can also pass power to your laptop through the same USB-C connection carrying the video signal, reverse charging that tops your laptop up while you work, instead of draining it.</p>
+        <h3 class="heading-divider">It can charge your laptop too.</h3>
+        <p>Because the Triple Aero runs on its own PD power adapter, it can also send power back to your laptop through the same USB-C connection that carries the video signal. Aura lists up to 30W, so your laptop can charge while you work.</p>
       </div>
       <div><img loading="lazy" decoding="async" src="assets/images/home/reverse-charging-cafe.jpg" alt="Reverse charging feature of the Triple Aero Pro Max at an outdoor café setup"></div>
     </div>
@@ -743,7 +736,7 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
       <div class="feature-copy">
         <span class="tag">Sound</span>
         <h3 class="heading-divider">Speakers built into the frame.</h3>
-        <p>Two 6Ω, 2W speakers are built directly into the monitor housing, so calls, videos, and music play without pairing a separate speaker or relying on your laptop's built-in audio.</p>
+        <p>Two 2W speakers are built into the frame, enough for calls without a separate speaker. Tom’s Hardware found them weak for music, so don’t expect them to replace a proper speaker.</p>
       </div>
       <div><img loading="lazy" decoding="async" src="assets/images/home/open-plan-office-speakers.jpg" alt="Triple Aero Pro Max being used in an open-plan office with built-in speakers"></div>
     </div>
@@ -751,31 +744,31 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
     <div class="feature-row">
       <div class="feature-copy">
         <span class="tag">Build</span>
-        <h3 class="heading-divider">Machined for daily folding and unfolding.</h3>
-        <p>The full aluminum body is built around pro-grade hinges rated for repeated use, a multi-level adjustable foot for height, and a magnetic lock that clicks the display into place at a full 180° rotation for presenting to someone across a table.</p>
+        <h3 class="heading-divider">Built for repeated folding and unfolding.</h3>
+        <p>The body is all aluminum, with sturdy hinges, a multi-level foot to set the height, and a magnetic lock that holds the screens at a full 180° for presenting to someone across a table.</p>
         <ul>
           <li style="color:var(--signal);">Magnets and metal tabs hold the screens closed when folded</li>
           <li style="color:var(--signal);">Magnetic 180° lock for presentation mode</li>
           <li style="color:var(--signal);">Multi-level height adjustment on the built-in stand</li>
         </ul>
       </div>
-      <div><img loading="lazy" decoding="async" src="assets/images/home/front-facing-angle.jpg" alt="Triple Aero Pro Max built-in adjustable kickstand"></div>
+      <div><img loading="lazy" decoding="async" src="assets/images/home/front-facing-angle.jpg" alt="Triple Aero Pro Max in front view"></div>
     </div>
 
     <div class="feature-row reverse">
       <div class="feature-copy">
         <span class="tag">Compatibility</span>
         <h3 class="heading-divider">Check your laptop against Aura’s compatibility list.</h3>
-        <p>Aura currently lists support for macOS 14 Sonoma, 15 Sequoia and 26 Tahoe on Apple silicon Macs from M1 to M5, Windows 10 and 11, and Ubuntu 20.04 to 24.04. Some units also support macOS 12 and newer. Intel Macs are not on Aura’s current list, so check your exact laptop on Aura’s page before ordering.</p>
+        <p>Aura’s page for the 15.6 inch model lists macOS 14 Sonoma, 15 Sequoia and 26 Tahoe on Apple silicon Macs from M1 to M5. Aura’s FAQ gives macOS 14 or newer for units with the DisplayLink driver and macOS 12 or newer for units with the Silicon Motion driver. Intel Macs are not listed on that page, but an older Aura page lists Intel processors, so check your exact laptop, and your Windows version, on Aura’s page before ordering.</p>
       </div>
-      <div><img loading="lazy" decoding="async" src="assets/images/home/mac-windows-compatibility.jpg" alt="Triple Aero Pro Max universal compatibility with Mac and Windows laptops"></div>
+      <div><img loading="lazy" decoding="async" src="assets/images/home/mac-windows-compatibility.jpg" alt="Triple Aero Pro Max shown with a Mac laptop and a Windows laptop; check Aura's compatibility list for your exact laptop"></div>
     </div>
 
     <div class="feature-row">
       <div class="feature-copy">
         <span class="tag">Gaming</span>
-        <h3 class="heading-divider">Each panel also runs off mini HDMI.</h3>
-        <p>Connect any HDMI source directly to a single panel and it opens the Triple Aero up to consoles, PlayStation 3 through 5, Xbox One and Series X/S, and Nintendo Switch 1 and 2, which can also connect over USB-C. The console may still need the unit on its power adapter to run all three screens.</p>
+        <h3 class="heading-divider">Each panel also has a mini HDMI input.</h3>
+        <p>Mini HDMI is a smaller version of the standard HDMI connector. You can connect a console or any HDMI source directly to one panel. Aura lists PlayStation 3 to 5, Xbox One and Series X/S, and Nintendo Switch 1 and 2. A console may still need the unit on its power adapter to run all three screens.</p>
       </div>
       <div><img loading="lazy" decoding="async" src="assets/images/home/console-gaming.jpg" alt="Triple Aero Pro Max used for console gaming, compatible with PlayStation, Xbox and Nintendo Switch"></div>
     </div>
@@ -783,8 +776,8 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
     <div class="feature-row reverse">
       <div class="feature-copy">
         <span class="tag">Resolution</span>
-        <h3 class="heading-divider">Full HD, Full HD+, or QHD, pick your sharpness.</h3>
-        <p>Depending on the size you choose, panels run at 1920×1080 Full HD, 1920×1200 Full HD+ (2.2K), or 2560×1440 QHD (2.5K) on the Ultra configuration. Aura lists the 15.6″ Full HD model at 300 nits brightness, 1500:1 contrast and 100% sRGB color coverage; check Aura’s page for the other sizes.</p>
+        <h3 class="heading-divider">Full HD, Full HD+ or QHD, depending on the size.</h3>
+        <p>Depending on the size you choose, panels run at 1920×1080 Full HD, 1920×1200 Full HD+ (2.2K), or QHD (2.5K) on the Ultra configuration, where Aura’s page gives no pixel count. Aura lists the 15.6″ Full HD model at 300 nits brightness, 1500:1 contrast and 100% sRGB color coverage; check Aura’s page for the other sizes. Nits measure brightness, and sRGB coverage describes how much of the standard web color range the screen can show.</p>
       </div>
       <div><img loading="lazy" decoding="async" src="assets/images/home/resolution-comparison.jpg" alt="Side-by-side comparison of Full HD, Full HD+ and QHD resolution on the Triple Aero Pro Max"></div>
     </div>
@@ -792,8 +785,8 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
     <div class="feature-row">
       <div class="feature-copy">
         <span class="tag">On the move</span>
-        <h3 class="heading-divider">Folds down to slide into a laptop bag.</h3>
-        <p>Closed, the panels lock flat to between 1.06 and 1.1 inches thick depending on size, thin enough to travel alongside a laptop rather than instead of one. A felt carrying sleeve is available separately for anyone who wants extra protection in transit.</p>
+        <h3 class="heading-divider">Folds flat to about an inch thick.</h3>
+        <p>Closed, the panels lock flat to between 1.06 and 1.18 inches thick, depending on size. It is not light, though. Aura lists 5.18 to 9.7 pounds, and Tom’s Guide needed a larger backpack for the 15.6-inch model. Aura also offers a felt carrying sleeve for extra protection.</p>
       </div>
       <div><img loading="lazy" decoding="async" src="assets/images/home/felt-travel-sleeve.jpg" alt="Packing the Triple Aero Pro Max into its felt travel sleeve"></div>
     </div>
@@ -810,7 +803,7 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
       </div>
       <div>
         <h2 class="heading-divider">Everything you need is in the box.</h2>
-        <p class="lede steel" style="margin-top:14px;">No separate cable or adapter purchases, it's ready to connect the moment it arrives.</p>
+        <p class="lede steel" style="margin-top:14px;">The cables and power adapter are included, so you don’t need to buy anything extra to get started.</p>
         <div class="box-list">
           <div>1x Triple Aero Pro Max unit</div>
           <div>1x USB-C to USB-C cable (video)</div>
@@ -823,7 +816,7 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
           <div class="icon">✧</div>
           <div>
             <h4 class="heading-divider">Included at no extra cost</h4>
-            <p>Every unit ships with tempered-glass screen protectors, professionally pre-installed on all three panels before it leaves the warehouse, one less thing to set up yourself.</p>
+            <p>Aura lists tempered-glass screen protectors for all three panels, pre-installed.</p>
           </div>
         </div>
       </div>
@@ -836,12 +829,12 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="feature-row" style="border-top:none;">
       <div>
-        <img loading="lazy" decoding="async" src="assets/images/home/used-outdoors-american-designed.jpg" alt="Triple Aero Pro Max used outdoors, American-designed brand">
+        <img loading="lazy" decoding="async" src="assets/images/home/used-outdoors-american-designed.jpg" alt="Triple Aero Pro Max set up outdoors with a laptop">
       </div>
       <div class="feature-copy">
         <span class="tag" style="color:var(--signal);">Aura Displays</span>
-        <h3 style="color:#fff;">Designed in the United States, shipped to more than <span style="color:var(--signal);">100 countries</span>.</h3>
-        <p style="color:var(--aluminum);">Aura Displays is an American brand shipping worldwide through DHL, FedEx, and UPS, typically arriving in 5–8 days depending on your location. Every unit carries CE, FCC, and RoHS certification, backed by a one-year worldwide warranty and a 14-day free return window.</p>
+        <h3 style="color:#fff;">A US brand, <span style="color:var(--signal);">shipped worldwide</span>.</h3>
+        <p style="color:var(--aluminum);">Aura Displays describes itself as a US company. It ships worldwide through DHL, FedEx and UPS, and Aura says orders arrive in 5 to 8 days on average, with free shipping on orders over $100. Aura lists CE, FCC and RoHS certification, a one-year warranty and a 14-day free return window.</p>
       </div>
     </div>
   </div>
@@ -850,7 +843,7 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
 <!-- ================= SOCIAL PROOF ================= -->
 <section class="section proof dark" id="reviews">
   <div class="wrap">
-    <h2 style="color:#fff;margin-bottom:44px;background:var(--signal);display:inline-block;padding:10px 20px;font-size:clamp(24px,5vw,44px);">Don't just take our word for it.</h2>
+    <h2 style="color:#fff;margin-bottom:44px;background:var(--signal);display:inline-block;padding:10px 20px;font-size:clamp(24px,5vw,44px);">What customers and reviewers say.</h2>
     <div class="proof-top">
       <div class="rating-block">
         <div class="rating-num">4.4</div>
@@ -895,7 +888,7 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
         </div>
         <div class="press-card">
           <div class="outlet"><a href="https://www.tomsguide.com/computing/monitors/i-tried-this-triple-display-laptop-screen-extender-and-it-made-me-feel-like-i-had-my-whole-home-office-in-my-backpack" target="_blank" rel="noopener">Tom’s Guide</a></div>
-          <p>A hands-on piece that liked the anti-glare screens outdoors and the idea of a portable triple setup, but found setup takes time and did not expect it to replace the writer’s usual portable monitor.</p>
+          <p>A hands-on piece that called it very well made and a big improvement over a clip-on extender, but found setup takes practice and called it bulky at about seven pounds. The writer saw it as best for hotel stays or a small-space desk.</p>
         </div>
       </div>
     </div>
@@ -912,11 +905,11 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
       <div>
         <h2>Questions worth asking before you buy.</h2>
         <div class="faq-honesty" style="margin-top:32px;">
-          <h4>The honest version, upfront</h4>
-          <p>A few things buyers sometimes don't realise until the box is open:</p>
+          <h4>Before you order</h4>
+          <p>Three things to check:</p>
           <ul>
-            <li>It is <strong>not plug-and-play</strong>, a short driver install is required on every operating system.</li>
-            <li>It needs its <strong>own power adapter</strong> plugged into a wall socket; a laptop's USB port alone can't run all three panels.</li>
+            <li>It is <strong>not plug and play</strong>. A short driver install is required.</li>
+            <li>Aura recommends running it from its <strong>own power adapter</strong>, plugged into a wall socket. Tom’s Guide found its laptop battery drained quickly without it.</li>
             <li>On a <strong>company-managed laptop</strong>, confirm your IT policy allows driver installation before ordering.</li>
           </ul>
           <a class="btn btn-block" href="https://aura-displays.com/p6efkg" target="_blank" rel="noopener sponsored" style="margin-top:22px;">Still good? See today's price →</a>
@@ -931,27 +924,27 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
 
         <details>
           <summary>Will it work with my work laptop?</summary>
-          <div class="a">It's compatible with most Windows and macOS laptops with a USB-C or HDMI port. The one exception is a company laptop with restricted admin permissions, since a driver install is required, check with your IT department first if that applies to you.</div>
+          <div class="a">Aura lists Windows 10 and 11 and macOS 14 or newer on Apple silicon Macs. Intel Macs are not listed on its current 15.6 inch page, but an older Aura page lists them, so check your exact laptop on Aura’s page. The exception is a company laptop with restricted admin permissions: a driver install is required, so check with your IT department first.</div>
         </details>
 
         <details>
           <summary>Does it drain my laptop's battery?</summary>
-          <div class="a">No. The unit has no internal battery of its own and runs entirely on its included power adapter. Because of that separate power source, it can actually send up to 30W back to your laptop through the same USB-C connection while you work.</div>
+          <div class="a">Not when you use the included power adapter. The unit has no battery of its own, and the adapter can also send up to 30W back to your laptop through the same USB-C connection. If you run it from the laptop alone, expect the battery to drain: Tom’s Guide’s laptop needed charging after a little over an hour.</div>
         </details>
 
         <details>
           <summary>Which size should I choose?</summary>
-          <div class="a">If it's mostly traveling with you, the 14" Plus is the lightest at 6.06 lbs. The 15.6" is the most popular middle ground. The 18.5" suits a setup that mostly stays on one desk, where the extra screen size outweighs the extra 9.7 lbs of carrying weight.</div>
+          <div class="a">If it's mostly traveling with you, the 14" Pro is the lightest at 5.18 lbs. The 15.6" is the middle option. The 18.5" suits a setup that mostly stays on one desk, where the extra screen size outweighs the extra 9.7 lbs of carrying weight.</div>
         </details>
 
         <details>
           <summary>What's covered by the warranty and return policy?</summary>
-          <div class="a">Every unit carries a one-year worldwide warranty against manufacturing defects. Orders placed directly through Aura can be returned free within 14 days of delivery. You can open and test it, then send it back complete in its original packaging.</div>
+          <div class="a">Every unit carries a one-year warranty against manufacturing defects. Orders placed directly through Aura can be returned free within 14 days of delivery. You can open and test it, then send it back complete in its original packaging.</div>
         </details>
 
         <details>
           <summary>Does it work with gaming consoles?</summary>
-          <div class="a">Yes, via the mini HDMI ports, PlayStation 3, 4 and 5, Xbox One and Series X/S, and Nintendo Switch 1 and 2 (the Switch can also connect over USB-C). Console connections may still need the unit plugged into its power adapter to run all three panels.</div>
+          <div class="a">Yes, through the mini HDMI ports. Aura lists PlayStation 3 to 5, Xbox One and Series X/S, and Nintendo Switch 1 and 2. A console may still need the unit plugged into its power adapter to run all three panels.</div>
         </details>
 
         <details>
@@ -968,9 +961,9 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
 <section class="risk">
   <div class="wrap">
     <div class="risk-grid">
-      <div class="risk-item"><div class="num">1 year</div><p>Worldwide warranty against manufacturing defects</p></div>
+      <div class="risk-item"><div class="num">1 year</div><p>Warranty against manufacturing defects</p></div>
       <div class="risk-item"><div class="num">14 days</div><p>Free returns on complete orders</p></div>
-      <div class="risk-item"><div class="num">100+</div><p>Countries served with tracked delivery</p></div>
+      <div class="risk-item"><div class="num">Worldwide</div><p>Shipping through DHL, FedEx or UPS</p></div>
       <div class="risk-item"><div class="num">CE · FCC</div><p>Certified, plus RoHS compliant construction</p></div>
     </div>
   </div>
@@ -979,8 +972,8 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
 <!-- ================= FINAL CTA ================= -->
 <section class="final" id="buy">
   <div class="wrap">
-    <h2>Stop working off one small screen.</h2>
-    <p class="lede">Four sizes, one setup process, a full year of warranty cover behind it.</p>
+    <h2>Ready to add three screens?</h2>
+    <p class="lede">Four models, one setup process and a one-year warranty.</p>
     <a class="btn" href="https://aura-displays.com/p6efkg" target="_blank" rel="noopener sponsored">See today's price at Aura →</a>
     <div class="fine">Ships worldwide · 14-day returns · 1-year warranty</div>
   </div>
@@ -993,7 +986,7 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="fp-head">
       <h2 class="heading-divider" id="fpHeading">Featured Products</h2>
-      <p class="lede">Discover our handpicked selection of innovative products, smart technology, and solutions designed to make everyday life better.</p>
+      <p class="lede">More portable displays from Aura Displays: single, dual, smart and desktop monitors.</p>
     </div>
     <div class="fp-grid" id="fpGrid"></div>
     <noscript><p class="fp-noscript">Turn on JavaScript to browse the featured products.</p></noscript>
@@ -1011,12 +1004,12 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
       <a class="lg-card" href="guides/portable-monitor-no-signal.html">
         <h3>Portable monitor says “No signal”? How to fix it</h3>
         <p>Why a portable monitor powers on but shows no picture, and the fixes to try in order: USB-C video support, cables, power, HDMI and drivers.</p>
-        <span class="more">Read the guide →</span>
+        <span class="more">Fix a “No signal” screen →</span>
       </a>
       <a class="lg-card" href="guides/triple-aero-pro-max-review.html">
         <h3>Is the Aura Triple Aero Pro Max worth it?</h3>
-        <p>What TechRadar, Tom’s Hardware, TweakTown and Gizmodo found, the connection problems to watch for, and what to check before you buy.</p>
-        <span class="more">Read the guide →</span>
+        <p>What TechRadar, Tom’s Hardware, TweakTown and Gizmodo found about the 15.6″ model, the connection problems to watch for, and what to check before you buy.</p>
+        <span class="more">Read the Pro Max review guide →</span>
       </a>
     </div>
     <p class="lg-all"><a href="guides/">See all guides →</a></p>
@@ -1027,7 +1020,7 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <img src="assets/images/home/ilvetotech-logo.png" alt="Ilvetotech" class="footer-logo">
+        <img src="assets/images/home/ilvetotech-logo.png" alt="ILVETOtech logo" class="footer-logo">
       </div>
       <nav class="footer-nav">
         <a href="#top">Home</a>
@@ -1047,20 +1040,12 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
         <a href="contact.html">Contact</a>
         <a href="privacy-policy.html">Privacy Policy</a>
       </nav>
-      <form class="footer-subscribe" id="footerSubscribe">
-        <label for="footerEmail">Get notified of price drops</label>
-        <div class="subscribe-row">
-          <input type="email" id="footerEmail" placeholder="you@email.com" required>
-          <button type="submit">Subscribe</button>
-        </div>
-        <div class="subscribe-msg" id="subscribeMsg"></div>
-      </form>
     </div>
-    <p class="disclosure">This page contains affiliate links. If you purchase the Triple Aero Pro Max through a link on this page, we may earn a commission at no extra cost to you. All specifications, pricing, and policies referenced above reflect information published by Aura Displays and are subject to change, please confirm current details on their site before ordering.</p>
+    <p class="disclosure">This page contains affiliate links. If you purchase the Triple Aero Pro Max through a link on this page, we may earn a commission at no extra cost to you. All specifications, pricing, and policies referenced above reflect information published by Aura Displays and are subject to change, so please confirm current details on its site before ordering. Last checked against Aura’s pages on 26 December 2026 (the 14 inch model’s figures were not re-checked). ILVETOtech has not tested these products. We check claims against Aura’s published information and label what reviewers and customers report.</p>
   </div>
 </footer>
 
-<a href="https://aura-displays.com/p6efkg" target="_blank" rel="noopener sponsored" class="side-cta">See today's price</a>
+
 <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
 
 <script>
@@ -1073,17 +1058,6 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
   backToTop.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
-
-  // footer subscribe form (visual confirmation only, connect to an email service to actually collect addresses)
-  const footerSubscribe = document.getElementById('footerSubscribe');
-  if(footerSubscribe){
-    footerSubscribe.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const msg = document.getElementById('subscribeMsg');
-      msg.textContent = "Thanks, you're on the list.";
-      footerSubscribe.reset();
-    });
-  }
 
   // section nav: click to scroll + persistent active state
   const sectionNavButtons = document.querySelectorAll('.section-nav button');
