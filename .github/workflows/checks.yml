@@ -1,0 +1,38 @@
+# Site checks. These run alongside the deploy workflow and never block it.
+name: Site checks
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  seo-and-links:
+    name: Links, images and SEO basics
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run site checks
+        run: python3 .github/scripts/check_site.py
+
+  lighthouse:
+    name: Speed, mobile and accessibility (Lighthouse)
+    runs-on: ubuntu-latest
+    continue-on-error: true   # scores are advice; they do not fail the run
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run Lighthouse
+        run: npx --yes @lhci/cli@0.14.x autorun
+      - name: Save reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-reports
+          path: .lighthouseci
