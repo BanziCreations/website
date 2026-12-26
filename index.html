@@ -122,7 +122,8 @@
     .topbar-brand span{display:none;}
   }
   @media(max-width:760px){
-    .section-nav{order:3;flex-basis:100%;margin-top:10px;padding-top:10px;border-top:1px solid var(--line-dark);}
+    .section-nav{order:3;flex-basis:100%;margin-top:10px;padding-top:10px;border-top:1px solid var(--line-dark);overflow:visible;flex-wrap:wrap;justify-content:center;}
+    .section-nav button{flex:1 1 30%;padding:8px 6px;}
     .topbar .wrap{flex-wrap:wrap;justify-content:center;gap:16px;}
     .topbar .btn{margin-left:0;}
     .topbar-brand img{height:44px;}
@@ -472,6 +473,9 @@
   @media(max-width:700px){.lg-grid{grid-template-columns:1fr;}}
   .disclosure-strip{background:#0f1113;border-bottom:1px solid var(--line-dark);padding:9px 0;text-align:center;}
   .disclosure-strip p{margin:0;color:#fff;font-size:14px;line-height:1.4;}
+  .how-we-check{padding:56px 0;}
+  .how-we-check .wrap p{max-width:760px;font-size:15px;line-height:1.6;margin:0 0 12px;}
+  .disclosure-strip a{color:#fff;text-decoration:underline;white-space:nowrap;}
   @media(max-width:700px){
     .section-nav button{min-height:44px;}
     footer a{display:inline-block;padding:10px 4px;}
@@ -498,20 +502,18 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
 </head>
 <body>
 
-<div class="disclosure-strip" role="note"><div class="wrap"><p>ILVETOtech may earn a commission when you buy through links on this page.</p></div></div>
+<div class="disclosure-strip" role="note"><div class="wrap"><p>ILVETOtech may earn a commission when you buy through links on this page. <a href="#how-we-check">How we check this page</a></p></div></div>
 
 <div class="topbar" id="topbar">
   <div class="wrap">
     <div class="topbar-brand"><img src="assets/images/home/ilvetotech-logo.png" alt="ILVETOtech logo"><span>Triple Aero Pro Max · Aura Displays</span></div>
     <nav class="section-nav" id="sectionNav">
-      <button class="active" data-target="#top">Home</button>
       <button data-target="#why">Why Upgrade</button>
       <button data-target="#how">How It Works</button>
       <button data-target="#models">Sizes</button>
       <button data-target="#features">Features</button>
       <button data-target="#reviews">Reviews</button>
       <button data-target="#faq">FAQ</button>
-      <button data-target="#buy">Buy Now</button>
     </nav>
     <a class="btn" href="https://aura-displays.com/p6efkg" target="_blank" rel="noopener sponsored">See price at Aura</a>
   </div>
@@ -520,9 +522,6 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
 <!-- ================= HERO ================= -->
 <section class="hero" id="top">
   <div class="wrap">
-    <div class="hero-disclosure">
-      <p>This page contains affiliate links; if you buy the Triple Aero Pro Max through one, we may earn a commission at no extra cost to you. Last checked against Aura’s pages on 26 December 2026 (the 15.6, 16 and 18.5 inch models, shipping, returns and warranty; the 14 inch figures were not re-checked). Please confirm details on Aura’s site before ordering. ILVETOtech has not tested these products. We check claims against Aura’s published information and label what reviewers and customers report.</p>
-    </div>
     <div class="hero-grid">
       <div>
         <div class="hero-eyebrow">Triple Aero Pro Max · four models</div>
@@ -966,6 +965,15 @@ src="https://www.facebook.com/tr?id=1156750293602007&ev=PageView&noscript=1"
       <div class="risk-item"><div class="num">Worldwide</div><p>Shipping through DHL, FedEx or UPS</p></div>
       <div class="risk-item"><div class="num">CE · FCC</div><p>Certified, plus RoHS compliant construction</p></div>
     </div>
+  </div>
+</section>
+
+<!-- ================= HOW WE CHECK ================= -->
+<section class="section how-we-check" id="how-we-check">
+  <div class="wrap">
+    <h2 class="heading-divider">How we check this page</h2>
+    <p>This page contains affiliate links. If you buy the Triple Aero Pro Max through one, we may earn a commission at no extra cost to you. ILVETOtech has not tested these products. We check claims against Aura’s published information and label what reviewers and customers report.</p>
+    <p>Last checked against Aura’s pages on 26 December 2026: the 15.6, 16 and 18.5 inch models and Aura’s shipping, return and warranty terms. The 14 inch model’s figures were not re-checked, so confirm them on Aura’s page. Please confirm current details on Aura’s site before ordering.</p>
   </div>
 </section>
 
