@@ -99,6 +99,7 @@
   if (product.category) summary.appendChild(el('p', 'pp-category', product.category));
   summary.appendChild(el('h1', 'pp-title rule', product.name));
   summary.appendChild(el('p', 'pp-intro', product.intro));
+  summary.appendChild(el('p', 'pp-note', 'ILVETOtech has not tested these products. This page summarizes Aura Displays\u2019 own collection page as read on 27 December 2026. Models, names, prices and specifications change, so check Aura\u2019s page.'));
   var buy = el('div', 'pp-buy');
   add(buy, buyButton(), disclosure(), el('p', 'pp-note', 'Opens the retailer\u2019s website in a new tab.'));
   summary.appendChild(buy);

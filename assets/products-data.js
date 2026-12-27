@@ -71,13 +71,13 @@ window.ILVETOTECH_PRODUCTS = [
       ["Display sizes", "13.3, 14, 15.6, 16 and 24 inches"],
       ["Resolution", "Full HD, Full HD+ or 4K, depending on the model"],
       ["Brightness", "280 or 300 nits, depending on the model"],
-      ["Connection", "USB-C cable to your laptop. One model also needs a 30W power adapter."],
+      ["Connection", "USB-C cable to your laptop."],
       ["Inputs", "2x USB-C on every model, and 1x mini HDMI on five of the six"],
       ["Software", "None required (plug and play) on all six models"],
       ["Compatibility", "macOS, Windows, Android, Linux, Chromebook, Surface, game consoles, and iPad and iPhone with USB-C"],
       ["Materials", "Composite or full aluminum, depending on the model"],
       ["Warranty", "One year, covering manufacturing defects (Aura Displays policy)"],
-      ["Shipping and returns", "Ships worldwide, typically in 4 to 7 days. 14-day returns on purchases made through Aura's website, with conditions."]
+      ["Shipping and returns", "Shipping time as listed on Aura's page. 14-day returns on purchases made through Aura's website, with conditions."]
     ],
     buyLabel: "Buy Now",
 
@@ -91,39 +91,38 @@ window.ILVETOTECH_PRODUCTS = [
     category: "Portable monitors",
 
     // --- Homepage card -------------------------------------------------
-    shortDescription: "Two screens per model for a wider workspace. Eight models from 14 to 24 inches, up to 2.5K QHD.",
+    shortDescription: "Two screens per model for a wider workspace. Models from 14 to 24 inches, up to 2.5K QHD.",
     image: "assets/images/products/dual-monitors.jpg",
     imageFallback: "assets/images/products/product-2.svg",   // local drawing, used only if the image above fails to load
     imageAlt: "Aura Displays Dual Monitors",
     buttonLabel: "Learn More",
 
     // --- Upsell strip (shown on the OTHER product pages) ---------------
-    upsellText: "Eight models with two screens each",
+    upsellText: "Two screens per model, plug and play or driver",
 
     // --- Product page --------------------------------------------------
-    intro: "Dual monitors add two screens to your setup, so you can keep more windows in view at once. Aura offers eight models to choose from.",
+    intro: "Dual monitors add two screens to your setup, so you can keep more windows in view at once. Aura offers several models to choose from.",
     overview: [
-      "The Dual Monitors collection has eight models with two screens each, in sizes from 14 to 24 inches. Resolutions run from Full HD up to 2.5K QHD, and brightness ranges from 280 to 320 nits depending on the model.",
+      "The Dual Monitors collection has models with two screens each, in sizes from 14 to 24 inches. Resolutions run from Full HD up to 2.5K QHD, and brightness ranges from 280 to 320 nits depending on the model.",
       "Some models are plug and play, while others need a quick software installation, so check the details if you use a work laptop with IT restrictions. Models are built from aluminum, composite, or a mix of the two. Pricing and availability are set by Aura Displays and can change, so check their page for current details."
     ],
     features: [
       { title: "Two screens, one workspace", text: "Each model adds two displays, so documents, messages and reference material can sit side by side." },
       { title: "Size and resolution choices", text: "Screens from 14 to 24 inches, in Full HD, 2.2K or 2.5K QHD, depending on the model." },
-      { title: "Plug and play or software", text: "Five models need no software. Three need a quick installation, so check which applies before you buy." },
+      { title: "Plug and play or software", text: "Some models need no software and others need a driver installation, so check which applies before you buy." },
       { title: "Wide device support", text: "Every model works with macOS, Windows and Android, and many also support Linux, Chromebook, Surface, game consoles, and USB-C iPad and iPhone." }
     ],
     specs: [
-      ["Models in the collection", "8"],
-      ["Screens", "Two per model, each 14, 15.6, 16 or 24 inches depending on the model"],
+            ["Screens", "Two per model, each 14, 15.6, 16 or 24 inches depending on the model"],
       ["Resolution", "Full HD, 2.2K (1920 x 1200) or 2.5K QHD (2560 x 1440), depending on the model"],
       ["Brightness", "280, 300 or 320 nits, depending on the model"],
       ["Connection", "One USB-C cable on six models, two USB cables on two models. One model also needs a 65W power adapter."],
       ["Inputs", "USB-C on every model, with mini HDMI on three models and HDMI, DisplayPort or a 3.5 mm jack on some"],
-      ["Software", "Plug and play on five models, quick software installation on three"],
+      ["Software", "Plug and play on some models, driver installation on others, depending on the model"],
       ["Compatibility", "macOS, Windows and Android on every model. Linux, Ubuntu, Chromebook, Surface, game console and USB-C iPad and iPhone support varies by model."],
       ["Materials", "Aluminum, composite, or a mix of both, depending on the model"],
       ["Warranty", "One year, covering manufacturing defects (Aura Displays policy)"],
-      ["Shipping and returns", "Ships worldwide, typically in 4 to 7 days. 14-day returns on purchases made through Aura's website, with conditions."]
+      ["Shipping and returns", "Shipping time as listed on Aura's page. 14-day returns on purchases made through Aura's website, with conditions."]
     ],
     buyLabel: "Buy Now",
 
@@ -149,7 +148,7 @@ window.ILVETOTECH_PRODUCTS = [
     // --- Product page --------------------------------------------------
     intro: "Aura's smart monitor runs Google TV, so you can stream over Wi-Fi without a laptop, then plug in and work whenever you want.",
     overview: [
-      "The Smart Monitors collection currently lists one model, the Home TV 24 inch (V6) with Google. It has a 23.8 inch Full HD (1920 x 1080) screen with 300 nits of brightness and an aluminum build.",
+      "The Smart Monitors collection currently lists one model, the Home TV 24 inch Google (Full HD). It has a 23.8 inch Full HD (1920 x 1080) screen with 300 nits of brightness and an aluminum build.",
       "As a standalone smart display it works without a laptop for streaming, and it can also be used as a monitor when you want to work. Pricing and availability are set by Aura Displays and can change, so check their page for current details."
     ],
     features: [
@@ -159,7 +158,7 @@ window.ILVETOTECH_PRODUCTS = [
       { title: "Aluminum construction", text: "Aura lists the material for this model as aluminum." }
     ],
     specs: [
-      ["Model", "Home TV 24 inch (V6) with Google (Full HD)"],
+      ["Model", "Home TV 24 inch Google (Full HD), listed by Aura as (V6)"],
       ["Screen", "23.8 inches, one screen"],
       ["Resolution", "1920 x 1080 Full HD"],
       ["Brightness", "300 nits"],
@@ -167,7 +166,7 @@ window.ILVETOTECH_PRODUCTS = [
       ["Material", "Aluminum"],
       ["Laptop fit", "Listed by Aura as suitable for all laptop sizes"],
       ["Warranty", "One year, covering manufacturing defects (Aura Displays policy)"],
-      ["Shipping and returns", "Ships worldwide, typically in 4 to 7 days. 14-day returns on purchases made through Aura's website, with conditions."]
+      ["Shipping and returns", "Shipping time as listed on Aura's page. 14-day returns on purchases made through Aura's website, with conditions."]
     ],
     buyLabel: "Buy Now",
 
@@ -193,14 +192,14 @@ window.ILVETOTECH_PRODUCTS = [
     // --- Product page --------------------------------------------------
     intro: "Aura's Desktop Monitors are larger screens made for a fixed desk, in 24 and 27 inch sizes, with Full HD and 4K options.",
     overview: [
-      "The Desktop Monitors collection has three models: the Single Fly 24 inch (Gen 1), the Dual Book Pro Wide 48 inch (Gen 1), which pairs two 24 inch screens, and the Single Glow Infinity (Gen 1), a 27 inch 4K screen.",
-      "All three are plug and play and are listed as compatible with macOS, Windows, Android, Linux, Chromebook, Surface, game consoles, and USB-C iPad and iPhone models. The Single Glow Infinity comes in several colours and lets you choose a hue to match your mood. Pricing and availability are set by Aura Displays and can change, so check their page for current details."
+      "The Desktop Monitors collection has three models: the Single Fly 24 inch (Gen 1), the Dual Book Pro Wide 48 inch (Gen 1), which pairs two 24 inch screens, and the Single Glow Infinity (Gen 1), a 27 inch 4K screen that Aura now lists as the Home Desk 27 inch Infinity (4K).",
+      "All three are plug and play and are listed as compatible with macOS, Windows, Android, Linux, Chromebook, Surface, game consoles, and USB-C iPad and iPhone models. The Single Glow Infinity comes in several colors and lets you choose a hue to match your mood. Pricing and availability are set by Aura Displays and can change, so check their page for current details."
     ],
     features: [
       { title: "Desk-sized screens", text: "24 inch and 27 inch options, plus a wide setup that pairs two 24 inch screens." },
       { title: "Full HD or 4K", text: "Choose Full HD, or step up to 4K on the 24 inch Single Fly and the 27 inch Single Glow Infinity." },
       { title: "No software to install", text: "All three models are plug and play." },
-      { title: "Colour choice", text: "The Single Glow Infinity is offered in several colours and lets you choose a hue." }
+      { title: "Color choice", text: "The Single Glow Infinity is offered in several colors and lets you choose a hue." }
     ],
     specs: [
       ["Models in the collection", "3"],
@@ -210,9 +209,9 @@ window.ILVETOTECH_PRODUCTS = [
       ["Software", "None required (plug and play) on all three models"],
       ["Compatibility", "macOS, Windows, Android, Linux, Chromebook, Surface, game consoles, and iPad and iPhone with USB-C"],
       ["Materials", "Composite or full aluminum, depending on the model"],
-      ["Colour options", "The Single Glow Infinity is offered in several colours"],
+      ["Color options", "The Single Glow Infinity is offered in several colors"],
       ["Warranty", "One year, covering manufacturing defects (Aura Displays policy)"],
-      ["Shipping and returns", "Ships worldwide, typically in 4 to 7 days. 14-day returns on purchases made through Aura's website, with conditions."]
+      ["Shipping and returns", "Shipping time as listed on Aura's page. 14-day returns on purchases made through Aura's website, with conditions."]
     ],
     buyLabel: "Buy Now",
 
