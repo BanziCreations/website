@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ILVETOtech guides</title>
+    <link>https://www.ilvetotech.com/guides/</link>
+    <atom:link href="https://www.ilvetotech.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Guides and summaries of published reviews for Aura portable monitors. Some links on our pages are affiliate links.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Lost or broken a part of your Aura monitor? What Aura lists and how to ask</title>
+      <link>https://www.ilvetotech.com/guides/aura-monitor-replacement-parts.html</link>
+      <guid isPermaLink="true">https://www.ilvetotech.com/guides/aura-monitor-replacement-parts.html</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Which spare parts Aura names, what its store sells and what its warranty says, read from Aura's own pages.</description>
+    </item>
+    <item>
+      <title>Portable monitor says "No signal"? How to fix it</title>
+      <link>https://www.ilvetotech.com/guides/portable-monitor-no-signal.html</link>
+      <guid isPermaLink="true">https://www.ilvetotech.com/guides/portable-monitor-no-signal.html</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Why a portable monitor powers on but shows no picture, and the fixes to try in order: USB-C video support, cables, power, HDMI and drivers.</description>
+    </item>
+    <item>
+      <title>Is the Aura Triple Aero Pro Max worth it? What four published reviews found</title>
+      <link>https://www.ilvetotech.com/guides/triple-aero-pro-max-review.html</link>
+      <guid isPermaLink="true">https://www.ilvetotech.com/guides/triple-aero-pro-max-review.html</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <description>A summary of four published reviews of the Aura Triple Aero Pro Max, with a buying checklist.</description>
+    </item>
+  </channel>
+</rss>
