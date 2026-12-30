@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aura Monitor Driver and Mac Setup Guide | ILVETOtech</title>
+<meta name="description" content="The driver app a multi-screen Aura monitor needs, the install order, what to allow on a Mac, and what to try when screens stay dark.">
+<link rel="canonical" href="https://www.ilvetotech.com/guides/aura-monitor-driver-mac-setup.html">
+<link rel="alternate" type="application/rss+xml" title="ILVETOtech guides" href="https://www.ilvetotech.com/feed.xml">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ILVETOTECH">
+<meta property="og:title" content="Aura monitor driver and Mac setup: install order, permissions and fixes">
+<meta property="og:description" content="The driver app a multi-screen Aura monitor needs, the install order, what to allow on a Mac, and what to try when screens stay dark.">
+<meta property="og:url" content="https://www.ilvetotech.com/guides/aura-monitor-driver-mac-setup.html">
+<meta property="og:image" content="https://www.ilvetotech.com/assets/og/driver-setup.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aura monitor driver and Mac setup: install order, permissions and fixes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.ilvetotech.com/assets/og/driver-setup.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Aura monitor driver and Mac setup: install order, permissions and fixes",
+  "description": "The driver app a multi-screen Aura monitor needs, the install order, what to allow on a Mac, and what to try when screens stay dark.",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "author": {
+    "@type": "Organization",
+    "name": "ILVETOTECH",
+    "url": "https://www.ilvetotech.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ILVETOTECH",
+    "url": "https://www.ilvetotech.com/"
+  },
+  "mainEntityOfPage": "https://www.ilvetotech.com/guides/aura-monitor-driver-mac-setup.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do Aura monitors need a driver?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aura lists a driver as required for its multi-screen models, including the Triple Aero Pro Max. Some other Aura monitors are plug and play, so check your model’s page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my Mac ask for screen recording?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The driver app reads the screen image so it can send it to the extra monitors. DisplayLink says its app does not send any data or pixels back to DisplayLink or Synaptics."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I have two Aura drivers installed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aura recommends keeping only the one that matches the monitor you are using, and fully uninstalling the other."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Did you test this?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. ILVETOtech has not tested any Aura product. This guide summarizes Aura’s help pages and the driver makers’ guides as of December 30, 2026."
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/product-page.css">
+<style>
+  .art{padding-top:28px;padding-bottom:72px;max-width:860px;}
+  .art h1{font-size:clamp(32px,4.4vw,52px);font-weight:800;line-height:1.08;}
+  .art-sub{margin-top:18px;font-size:clamp(18px,1.8vw,21px);line-height:1.5;color:var(--steel);}
+  .art-meta{margin-top:14px;font-size:14px;color:var(--steel);}
+  .art h2{font-size:clamp(24px,3vw,32px);font-weight:700;margin-top:56px;}
+  .art h3{font-size:19px;font-weight:700;margin-top:28px;}
+  .art p{margin-top:16px;color:var(--ink);}
+  .art ul{margin:16px 0 0;padding-left:22px;line-height:1.65;}
+  .art li{margin-top:10px;}
+  .art a{text-underline-offset:3px;}
+  .art a:hover{color:var(--signal);}
+  .art-verdict{margin-top:32px;padding:24px 26px;background:#fff;border:1px solid var(--line-light);border-left:4px solid var(--signal);}
+  .art-verdict h2{margin-top:0;font-size:22px;}
+  .art-verdict p{margin-top:12px;}
+  .art-note{margin-top:20px;padding:14px 16px;border-left:3px solid var(--aluminum);background:var(--paper-2);font-size:15px;line-height:1.6;}
+  .art-table-wrap{margin-top:22px;overflow-x:auto;}
+  .art-table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5;}
+  .art-table th,.art-table td{padding:14px 12px 14px 0;border-top:1px solid var(--line-light);text-align:left;vertical-align:top;}
+  .art-table tr:last-child td{border-bottom:1px solid var(--line-light);}
+  .art-table th{font-family:var(--font-display);font-weight:600;white-space:nowrap;}
+  .art-table td{color:var(--steel);}
+  .art-table td strong{color:var(--ink);}
+  .art-cta{margin-top:36px;}
+  .art-sources{font-size:15px;}
+  .art-faq h3{margin-top:26px;}
+  @media (max-width:560px){.art{padding-bottom:56px;} .art-verdict{padding:20px 18px;} .art-table{font-size:14px;} .art-table th{white-space:normal;} .art-table th,.art-table td{padding-right:8px;}}
+
+  /* Table of contents */
+  .toc{margin-top:28px;padding:20px 24px;background:#fff;border:1px solid var(--line-light);border-radius:2px;}
+  .toc-title{font-family:var(--font-display);font-weight:700;font-size:16px;}
+  .toc ol{margin:12px 0 0;padding-left:22px;columns:2;column-gap:36px;font-size:15px;line-height:1.5;}
+  .toc li{margin:0 0 8px;break-inside:avoid;}
+  .toc a{color:var(--ink);text-underline-offset:3px;}
+  .toc a:hover{color:var(--signal);}
+  .art h2,.about h2,.legal h2{scroll-margin-top:96px;}
+  @media (max-width:700px){.toc ol{columns:1;}}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="pp-header">
+  <div class="wrap">
+    <a class="pp-logo" href="../index.html"><img src="../assets/logo-white.png" alt="Ilvetotech home"></a>
+    <nav class="pp-nav" aria-label="Site">
+      <a class="pp-nav-secondary" href="../index.html#featured-products">All Products</a>
+      <a href="../index.html">Back to Home</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap art">
+
+  <nav class="pp-crumbs" aria-label="Breadcrumb" style="padding-top:0;margin-bottom:28px;">
+    <ol>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="index.html">Guides</a></li>
+      <li aria-current="page">Driver and Mac setup</li>
+    </ol>
+  </nav>
+
+  <h1>Aura monitor driver and Mac setup: install order, permissions and fixes</h1>
+  <p class="art-sub">Which driver app your Aura monitor needs, the order to install it in, and what to allow on a Mac.</p>
+  <p class="art-meta">By ILVETOtech. Updated December 30, 2026.</p>
+
+  <div class="art-verdict">
+    <h2>The short answer</h2>
+    <p>Multi-screen Aura monitors need a driver app, and Aura says to install it before you plug the monitor in. On a Mac you also have to allow screen recording, or the extra screens stay black. We have not tested any Aura product, so everything here comes from Aura’s pages and the driver makers’ own guides, listed at the end.</p>
+  </div>
+
+  <p class="art-note"><strong>Affiliate disclosure:</strong> Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. <strong>How we wrote this:</strong> we have not tested any Aura product, driver or setup. This page summarizes published pages read on December 30, 2026. Aura’s installer may look different from the maker guides described here, and the pages can change.</p>
+
+  <nav class="toc" aria-label="Table of contents">
+    <div class="toc-title">On this page</div>
+    <ol>
+      <li><a href="#which-driver">Which driver do you have?</a></li>
+      <li><a href="#install-order">Install order and ports</a></li>
+      <li><a href="#mac-setup">Mac setup, step by step</a></li>
+      <li><a href="#mac-problems">Mac problems</a></li>
+      <li><a href="#windows-setup">Windows setup</a></li>
+      <li><a href="#clean-reinstall">Clean reinstall</a></li>
+      <li><a href="#still-stuck">Still stuck?</a></li>
+      <li><a href="#common-questions">Common questions</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="which-driver">Which driver do you have?</h2>
+  <p>Aura support told us by email on December 28, 2026 that the software is either DisplayLink or Silicon Motion, depending on the batch. Aura’s own pages use other names for it, such as “the Triple Aero driver”, SM76X, SM77X or RacerUSB, and they do not say which maker each name belongs to.</p>
+  <p>To find out which one you have, install the driver from Aura’s page and look at the app’s name in your Mac menu bar or in your Windows app list. It will say DisplayLink or InstantView (Silicon Motion). Both do the same job: they send the picture to the extra screens over USB-C.</p>
+  <p>Keep only one. Aura warns that installing drivers for several Aura monitors, for example a Dual Boost (SM76X) and a Triple Boost (SM77X), can stop a monitor from working. Its advice is to keep only the driver that matches the monitor you are using and fully uninstall the other.</p>
+
+  <h2 id="install-order">Install order and ports</h2>
+  <p>Aura’s help desk gives this order for the Triple Aero. Other models can differ, so check your model’s page.</p>
+  <ol>
+    <li>Install the driver first, before connecting the monitor. Aura says this is what lets all three screens activate.</li>
+    <li>Plug the power adapter into the port marked PD. Aura describes a white cable from the wall adapter to this port.</li>
+    <li>Plug the laptop cable into the port marked USB-C. Aura describes a black angled cable from this port to your laptop.</li>
+    <li>Set the displays to Extend in your system settings and choose 1920 x 1080.</li>
+  </ol>
+  <p>The single USB-C cable only works if your laptop’s port supports video output (DisplayPort Alt Mode) and Power Delivery, according to the Triple Aero manual. If a screen stays dark, our <a href="portable-monitor-no-signal.html">no signal guide</a> walks through the cable and port checks, and the <a href="triple-aero-pro-max-review.html">Pro Max review guide</a> summarizes what reviewers reported about drivers.</p>
+  <p>On a company laptop, the driver may need your IT team’s approval before it will install. Aura’s manual says the same.</p>
+
+  <h2 id="mac-setup">Mac setup, step by step</h2>
+  <p>These steps follow the driver makers’ guides for macOS 14 and newer. Your screens and wording may differ slightly, and Aura’s installer may not match them exactly.</p>
+  <ol>
+    <li>Download the driver for your Mac from Aura’s technical specifications or support page, then open the installer and follow the prompts. Enter your Mac password when asked.</li>
+    <li>Connect the monitor when the installer asks you to.</li>
+    <li>When macOS asks, click <strong>Open System Settings</strong>. Go to <strong>Privacy &amp; Security</strong>, then <strong>Screen &amp; System Audio Recording</strong> (called <strong>Screen Recording</strong> on macOS 13 and 14).</li>
+    <li>Turn on the switch for the driver app (DisplayLink Manager or InstantView). Enter your password if asked.</li>
+    <li>Click <strong>Quit &amp; Reopen</strong> when prompted. If macOS asks to allow screen and audio access, click <strong>Allow</strong>.</li>
+    <li>Keep the app running. The extra screens only work while it is open, and it is not running at the login screen, so they stay dark until you sign in.</li>
+  </ol>
+  <p>The permission sounds alarming, but DisplayLink says its app needs it only to read the pixels it sends to the monitor, and that it sends no data back to DisplayLink or Synaptics. From macOS 14 you may see a “capturing your screen” notice in the menu bar while it runs. Plugable, a reseller of DisplayLink products, calls this expected.</p>
+
+  <h2 id="mac-problems">Mac problems</h2>
+  <ul>
+    <li><strong>Screens stay black after install.</strong> The most common cause the makers name is a missing screen recording permission. Recheck step 4, then quit and reopen the app.</li>
+    <li><strong>Screens went dark after a restart.</strong> The app was not running. Open it, and set it to start at login.</li>
+    <li><strong>Works for a month, then stops (macOS 15 and later).</strong> If your app is Silicon Motion InstantView, Plugable says macOS 15 asks you to allow it for one month and renew it each month, and the display stops if you do not. Aura has not said whether its driver does this.</li>
+    <li><strong>Your Mac only drives one screen.</strong> Apple limits how many external displays each chip drives. MacRumors reports that the standard M1, M2 and M3 chips support one, and Plugable lists the base M5 at two. That limit is why a software driver is needed. How Aura’s screens count against it is unavailable.</li>
+  </ul>
+
+  <h2 id="windows-setup">Windows setup</h2>
+  <p>Aura’s pages list Windows 10 and 11 (some product pages also list older versions). DisplayLink’s current Windows release, 12.2 of June 29, 2026, supports Windows 10 and 11 only, so use one of those.</p>
+  <ol>
+    <li>Download and run the Windows driver from Aura’s page. Some Silicon Motion drivers also arrive through Windows Update, so check Settings, Apps first. Whether Aura’s does is unavailable.</li>
+    <li>Restart Windows.</li>
+    <li>Connect the monitor, then open <strong>Settings, System, Display</strong> and choose <strong>Extend these displays</strong>.</li>
+  </ol>
+
+  <h2 id="clean-reinstall">Clean reinstall</h2>
+  <p>When the screens still fail, Aura’s advice is to remove the old driver and start again.</p>
+  <ol>
+    <li>On a Mac, click the app’s menu bar icon and choose <strong>Remove application</strong> or <strong>Quit and Uninstall</strong>. On Windows, open <strong>Control Panel, Programs, Uninstall a Program</strong> and remove the driver.</li>
+    <li>On a Mac, switch off that app’s screen recording permission, per Aura.</li>
+    <li>Restart the computer.</li>
+    <li>Install the correct driver again, then reconnect power and the laptop cable.</li>
+  </ol>
+
+  <h2 id="still-stuck">Still stuck?</h2>
+  <p>Check that the power adapter is in the PD port, that the laptop cable is in the USB-C port, and that your laptop’s port supports video output. Our <a href="aura-monitor-replacement-parts.html">replacement parts guide</a> covers cables and adapters. Otherwise contact Aura at <!--email_off--><a href="mailto:hello@aura-displays.com">hello@aura-displays.com</a><!--/email_off-->, and tell them your model, your computer, your macOS or Windows version, and which driver app you installed.</p>
+
+  <h2 id="common-questions">Common questions</h2>
+  <div class="art-faq">
+    <h3>Do Aura monitors need a driver?</h3>
+    <p>Aura lists a driver as required for its multi-screen models, including the Triple Aero Pro Max. Some other Aura monitors are plug and play, so check your model’s page.</p>
+
+    <h3>Why does my Mac ask for screen recording?</h3>
+    <p>The driver app reads the screen image so it can send it to the extra monitors. DisplayLink says its app does not send any data or pixels back to DisplayLink or Synaptics.</p>
+
+    <h3>Can I have two Aura drivers installed?</h3>
+    <p>Aura recommends keeping only the one that matches the monitor you are using, and fully uninstalling the other.</p>
+
+    <h3>Did you test this?</h3>
+    <p>No. ILVETOtech has not tested any Aura product. This guide summarizes Aura’s help pages and the driver makers’ guides as of December 30, 2026.</p>
+
+  </div>
+
+  <p class="art-cta">
+    <a class="btn" href="https://aura-displays.com/p6efkg" target="_blank" rel="noopener sponsored">Visit Aura Displays</a>
+  </p>
+  <p style="font-size:14px;color:var(--steel);">Opens Aura Displays in a new tab. Affiliate link.</p>
+
+  <h2 id="sources">Sources</h2>
+  <ul class="art-sources">
+    <li><a href="https://uk.aura-displays.com/pages/technical-specifications" rel="noopener">Aura Triple Aero Pro Max (Gen 2) specifications</a></li>
+    <li><a href="https://aura-displays.com/a/helpdesk/triple-aero-156%22-pro-max/my-triple-aero-is-only-displaying-on-1-or-2-screens-%E2%80%94-how-do-i-fix-this" rel="noopener">Aura help desk: Triple Aero shows only 1 or 2 screens</a></li>
+    <li><a href="https://aura-displays.com/a/helpdesk/triple-boost-14%22-pro/why-is-my-aura-monitor-not-working-after-installing-multiple-drivers-sm76x-and-sm77x" rel="noopener">Aura help desk: multiple drivers SM76X and SM77X</a></li>
+    <li><a href="https://manuals.plus/asin/B0FHXGLG5X" rel="noopener">Triple Aero 15.6 Pro Max manual, copy hosted by manuals.plus</a></li>
+    <li><a href="https://support.displaylink.com/knowledgebase/articles/2008685" rel="noopener">DisplayLink: macOS screen recording permission</a></li>
+    <li><a href="https://kb.plugable.com/question/1595423" rel="noopener">Plugable: DisplayLink Manager on macOS</a></li>
+    <li><a href="https://kb.plugable.com/question/1237488" rel="noopener">Plugable: Silicon Motion InstantView on macOS</a></li>
+    <li><a href="https://www.synaptics.com/sites/default/files/release_notes/2026-07/DisplayLink%20USB%20Graphics%20Software%20for%20Windows12.2%20M2-Release%20Notes.txt" rel="noopener">Synaptics DisplayLink Windows 12.2 release notes</a></li>
+    <li><a href="https://www.macrumors.com/2023/11/02/m3-chip-still-supports-one-external-display/" rel="noopener">MacRumors: M3 and external displays</a></li>
+    <li><a href="https://plugable.com/blogs/news/how-many-monitors-can-your-mac-support-a-guide-to-apple-silicon-display-capabilities" rel="noopener">Plugable: Apple silicon display capabilities</a></li>
+  </ul>
+
+</article>
+</main>
+
+<footer class="pp-footer">
+  <div class="wrap">
+    <div class="pp-footer-top">
+      <a href="../index.html"><img src="../assets/logo-white.png" alt="Ilvetotech home"></a>
+      <nav class="pp-footer-nav" aria-label="Footer">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#featured-products">Featured Products</a>
+        <a href="index.html">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
+    <p><strong>Affiliate Disclosure:</strong> Some links on this page are affiliate links. If you purchase through these links, we may earn a commission at no additional cost to you.</p>
+  </div>
+</footer>
+
+</body>
+</html>
